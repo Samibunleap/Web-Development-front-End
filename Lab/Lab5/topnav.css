@@ -1,0 +1,99 @@
+:root{
+    --background: #0f172a; /* dark navy */
+    --white: #e2e8f0; /* light text */
+    --accent: #22c55e; /* green */
+    --hover: #1f2937; /* darker hover */
+    --focus: #93c5fd; /* focus ring */
+}
+/* Reset/utility */
+*{ box-sizing: border-box; } body { 
+    margin: 0; 
+    font-family: system-ui, Arial, sans-serif; 
+    background: #fff; color: #111; 
+}
+/* NAVBAR */
+nav {
+    background: var(--background);
+    color: var(--white);
+    position: sticky; top: 0; z-index: 1000;
+}
+.nav-inner{
+    max-width: 1100px;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding : 0.5rem 1rem;
+}
+.brand a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+.brand a:hover{
+    color: var(--accent);
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}.menu a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.menu a:hover{
+    color: var(--accent);
+
+}
+.menu a:focus-visible { 
+    outline: 3px solid var(--focus);
+    outline-offset: 2px; 
+}
+/* Mobile toggle */
+.toggle { 
+    display: none;
+}
+.toggle-label {
+    display: none;
+    cursor: pointer;
+    padding: 0.4rem;
+    border-radius: 6px;
+    border: 1px solid #334155;
+}
+.toggle-label:focus-visible { 
+    outline: 3px solid var(--focus); 
+    outline-offset: 2px;
+}
+/* Responsive stack menu on small screens */
+@media (max-width: 640px) {
+.nav-inner { 
+    flex-wrap: wrap; gap: 0.5rem; }
+.menu {
+    flex-direction: column;
+    width: 100%;
+    display: none; 
+    background: var(--background);
+    border-top: 1px solid #334155;
+    padding: 0.5rem 0;
+}
+/* Show hamburger button */
+.toggle-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--white);
+}
+/* If checkbox is checked, show menu */
+.toggle:checked + .toggle-label + ul.menu { 
+    display: flex;}
+}
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
