@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamplate web page contact</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+        .nav {
+            background-color: #333;
+            overflow: hidden;
+            
+        }
+        .nav a{
+            align-items: center;
+            display: inline-block;
+            padding: 14px 16px;
+            color: white;
+            text-align: center; 
+            text-decoration: none;
+        }
+        .container-form {
+            background-color:rgb(255, 255, 255);
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 50px;
+            box-shadow: 0 0 10px rgba(218, 65, 65, 0.1);
+
+        }
+        form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #000000;
+            border-radius: 10px;
+            box-sizing: border-box;
+        }
+        label {
+            display: flex;
+            font-weight: bold;
+            color:#333;
+        }
+        input:focus, textarea:focus {
+            border-color:rgb(76, 150, 240);
+            outline: none;
+        }
+        button{
+            width: 100%;
+            padding: 10px;
+            background-color:rgb(76, 150, 240);
+            color: white;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: rgb(0, 0, 0);
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="container-form">
+        <form>
+            <h2>Contact Us</h2>
+            <label for="Name">Name:</label><br>
+            <input type="text" id="Name" name="Name" placeholder="Your Name"><br><br>
+            
+            <label for="Email">Email:</label><br>
+            <input type="email" id="Email" name="Email" placeholder="Your Email"><br><br>   
+
+            <label for="Message">Message:</label><br>
+            <textarea id="Message" name="Message" rows="4" cols="50" placeholder="Your Message"></textarea><br><br>
+
+            <button type="submit">Send messages </button>
+        </form>
+    </section>
+    
+</body>
+</html>
